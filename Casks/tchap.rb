@@ -21,7 +21,7 @@ cask "tchap" do
     run "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "{{appdir}}/Tchap.app"]
   end
 
-  uninstall quit: "net.whatsapp.WhatsApp"
+  uninstall quit: "fr.gouv.beta.tchap-desktop"
 
   zap trash: [
     "~/Library/Application Support/fr.gouv.beta.tchap-desktop",
