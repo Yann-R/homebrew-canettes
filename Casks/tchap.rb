@@ -1,6 +1,6 @@
 cask "tchap" do
-  version "4.21.5"
-  sha256 "39e54a98931f42a57a8172db483403d0b67748fedab06509bb793ab8d7fedb36"
+  version "4.23.0"
+  sha256 "6c5017dadb89fce275ed1737f6dd2a17422d61a755557bf4395ce0cf2a254459"
 
   url "https://github.com/tchapgouv/tchap-desktop/releases/download/tchap-#{version}/Tchap-prod_#{version}_universal.dmg"
   name "Tchap"
@@ -17,12 +17,11 @@ cask "tchap" do
 
   app "Tchap.app"
 
-  postflight do
-    app_path = appdir/"Tchap.app"
-    next unless app_path.exist?
-
-    system_command "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", app_path]
+  postflight_steps do
+    run "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "{{appdir}}/Tchap.app"]
   end
+
+  uninstall quit: "net.whatsapp.WhatsApp"
 
   zap trash: [
     "~/Library/Application Support/fr.gouv.beta.tchap-desktop",
