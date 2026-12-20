@@ -1,6 +1,6 @@
 cask "tchap" do
-  version "4.23.0"
-  sha256 "6c5017dadb89fce275ed1737f6dd2a17422d61a755557bf4395ce0cf2a254459"
+  version "4.25.1"
+  sha256 "932c8271e7ae949bfdbc07c4a8caf275658b0208d28d8c6a76551514fa8b01bb"
 
   url "https://github.com/tchapgouv/tchap-desktop/releases/download/tchap-#{version}/Tchap-prod_#{version}_universal.dmg"
   name "Tchap"
