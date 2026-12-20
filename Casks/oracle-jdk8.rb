@@ -1,9 +1,9 @@
 cask "oracle-jdk8" do
   arch arm: "aarch64", intel: "x64"
 
-  version "1.8.0_511" # Java 8 Update 511
-  sha256 arm:   "a15a4ce28e829e70595eb07f66fa3e674e2d21cb8e2ab6ed236a8ad8727742d4",
-         intel: "01ab86245ce07eb720c10e8b0e5c58ee118353997ae335775301361f53ff669c"
+  version "1.8.0_513" # Java 8 Update 513
+  sha256 arm:   "e19ff6f69df6143cc85680612597f10204f9b509771e5a1cd360fde8b35a3d54",
+         intel: "e38ddb57d40ac0dcd8aac998e72756a5ef2d9b6ae07947a3f47059466051e61e"
 
   # version in brew = major.minor.patch, then extract java update number from inside the patch version
   java_update = version.patch.sub(/.*_(\d+).*/, '\1') # e.g. 172 for version 1.8.0_172-b10
